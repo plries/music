@@ -23,5 +23,9 @@ export const songs: SongType[] = [
   {
     name: 'dark magic',
     artist: 'quadeca'
-  }
+  },
+  {
+    name: 'the feeling',
+    artist: 'steve lacy'
+  },
 ]
