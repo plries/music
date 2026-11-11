@@ -168,5 +168,56 @@
       "lightVibrant": "#ef7a8c",
       "lightMuted": "#d3a3a3"
     }
+  },
+  {
+    "id": "hope over everything dylan thom",
+    "href": "https://open.spotify.com/track/30LA1IUCauKY9njstCwA7B",
+    "title": "Hope Over Everything",
+    "artist": "Dylan Thom",
+    "album": "The Day",
+    "date": "2026-11-11T07:15:25.653Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273e117b00d252173b40f8ccb74",
+    "colors": {
+      "vibrant": "#6e8790",
+      "muted": "#748a9c",
+      "darkVibrant": "#39464b",
+      "darkMuted": "#3c332c",
+      "lightVibrant": "#b3c0c5",
+      "lightMuted": "#80969e"
+    }
+  },
+  {
+    "id": "mother mary derby",
+    "href": "https://open.spotify.com/track/1l4RoNm9LRf3lURN92Rtra",
+    "title": "Mother Mary",
+    "artist": "Derby",
+    "album": "Slugger",
+    "date": "2026-11-11T07:15:25.363Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273ddc0843659c6ff3a8cf3590e",
+    "colors": {
+      "vibrant": "#978267",
+      "muted": "#857c5c",
+      "darkVibrant": "#4e4335",
+      "darkMuted": "#564a3b",
+      "lightVibrant": "#c9beb0",
+      "lightMuted": "#5a4e3e"
+    }
+  },
+  {
+    "id": "ne plus ultra ear",
+    "href": "https://open.spotify.com/track/3JcLs0pJ2u3ptbFDfbGxBg",
+    "title": "Ne Plus Ultra",
+    "artist": "ear",
+    "album": "Rumspringa",
+    "date": "2026-11-11T07:17:53.793Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273ff70e306fc821eefc96552c1",
+    "colors": {
+      "vibrant": "#fa2452",
+      "muted": "#949077",
+      "darkVibrant": "#c5051c",
+      "darkMuted": "#3f5732",
+      "lightVibrant": "#fc4a84",
+      "lightMuted": "#d4bcad"
+    }
   }
 ]

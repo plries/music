@@ -43,5 +43,17 @@ export const songs: SongType[] = [
   {
     name: 'spring (love me)',
     artist: '2hollis'
+  },
+  {
+    name: 'hope over everything',
+    artist: 'dylan thom'
+  },
+  {
+    name: 'mother mary',
+    artist: 'derby'
+  },
+  {
+    name: 'ne plus ultra',
+    artist: 'ear'
   }
 ]
