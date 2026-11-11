@@ -28,4 +28,20 @@ export const songs: SongType[] = [
     name: 'the feeling',
     artist: 'steve lacy'
   },
+  {
+    name: 'unlimited love',
+    artist: 'underscores'
+  },
+  {
+    name: 'it goes like this',
+    artist: 'quadeca'
+  },
+  {
+    name: 'bounds',
+    artist: 'sekko'
+  },
+  {
+    name: 'spring (love me)',
+    artist: '2hollis'
+  }
 ]

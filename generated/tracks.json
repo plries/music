@@ -49,5 +49,124 @@
       "lightVibrant": "#cceca4",
       "lightMuted": "#c5bcab"
     }
+  },
+  {
+    "id": "all i am ninajirachi",
+    "href": "https://open.spotify.com/track/3CbF4eluvVhJ9v0axMj2Rk",
+    "title": "All I Am",
+    "artist": "Ninajirachi",
+    "album": "I Love My Computer",
+    "date": "2026-05-25T07:02:10.379Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b2733b9b742c5c525af6e6767d87",
+    "colors": {
+      "vibrant": "#1d73de",
+      "muted": "#647893",
+      "darkVibrant": "#0d52c9",
+      "darkMuted": "#2e3646",
+      "lightVibrant": "#b0dcec",
+      "lightMuted": "#a7b6cd"
+    }
+  },
+  {
+    "id": "dark magic quadeca",
+    "href": "https://open.spotify.com/track/2h3KBpfuC8LtaNJiQ137iP",
+    "title": "Dark magic",
+    "artist": "Quadeca",
+    "album": "Life 1",
+    "date": "2026-05-30T07:02:10.161Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273022501794da0a51a2fcfb81a",
+    "colors": {
+      "vibrant": "#9c5c13",
+      "muted": "#b48454",
+      "darkVibrant": "#9c540c",
+      "darkMuted": "#54443b",
+      "lightVibrant": "#d4bda4",
+      "lightMuted": "#c4ac97"
+    }
+  },
+  {
+    "id": "the feeling steve lacy",
+    "href": "https://open.spotify.com/track/3SoarlzPEiF7NgSeGsh44S",
+    "title": "the feeling",
+    "artist": "Steve Lacy",
+    "album": "the feeling",
+    "date": "2026-06-08T07:02:10.028Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c2051e257fca29adecca19ee",
+    "colors": {
+      "vibrant": "#f01399",
+      "muted": "#837567",
+      "darkVibrant": "#94106b",
+      "darkMuted": "#553d4a",
+      "lightVibrant": "#e496c1",
+      "lightMuted": "#cac6ba"
+    }
+  },
+  {
+    "id": "unlimited love underscores",
+    "href": "https://open.spotify.com/track/7tCX63cXtClUjasZyBwSkW",
+    "title": "Unlimited Love",
+    "artist": "underscores",
+    "album": "Unlimited Love b/w The Peace (Frost Children Remix)",
+    "date": "2026-11-11T07:09:41.058Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273bbf4052105b0c4a330ef6981",
+    "colors": {
+      "vibrant": "#5d4bb3",
+      "muted": "#84848c",
+      "darkVibrant": "#231c43",
+      "darkMuted": "#393556",
+      "lightVibrant": "#aba1d7",
+      "lightMuted": "#bcbcbc"
+    }
+  },
+  {
+    "id": "it goes like this quadeca",
+    "href": "https://open.spotify.com/track/0Z1hvbWG6GJNfra89uS5Gx",
+    "title": "It goes like this",
+    "artist": "Quadeca",
+    "album": "Life 1",
+    "date": "2026-11-11T07:09:40.837Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273022501794da0a51a2fcfb81a",
+    "colors": {
+      "vibrant": "#9c5c13",
+      "muted": "#b48454",
+      "darkVibrant": "#9c540c",
+      "darkMuted": "#54443b",
+      "lightVibrant": "#d4bda4",
+      "lightMuted": "#c4ac97"
+    }
+  },
+  {
+    "id": "bounds sekko",
+    "href": "https://open.spotify.com/track/0yoQNELZEto1P4lOSuxNtF",
+    "title": "Bounds",
+    "artist": "Sekko",
+    "album": "Bounds",
+    "date": "2026-11-11T07:09:41.049Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b2735c9fe0b24b9ab2775333fb3c",
+    "colors": {
+      "vibrant": "#b67c5e",
+      "muted": "#998978",
+      "darkVibrant": "#687023",
+      "darkMuted": "#1c1423",
+      "lightVibrant": "#d5b4a3",
+      "lightMuted": "#c0ac9d"
+    }
+  },
+  {
+    "id": "spring (love me) 2hollis",
+    "href": "https://open.spotify.com/track/1Oonp882rxC4JEkLCfhUFL",
+    "title": "Spring (Love Me)",
+    "artist": "2hollis",
+    "album": "Pirouette",
+    "date": "2026-11-11T07:09:41.448Z",
+    "image": "https://i.scdn.co/image/ab67616d0000b273f656e59fb2a7d54ce94c4047",
+    "colors": {
+      "vibrant": "#cd454e",
+      "muted": "#677794",
+      "darkVibrant": "#8a413d",
+      "darkMuted": "#78444c",
+      "lightVibrant": "#ef7a8c",
+      "lightMuted": "#d3a3a3"
+    }
   }
 ]
